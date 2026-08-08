@@ -1,0 +1,89 @@
+> [debug] [2026-08-08T16:41:56.770Z] Found config in file "c:\Users\Usuario\Downloads\land page Manuela Agudelo\vercel.json"
+Vercel CLI 58.4.4 (Node.js 24.18.0)
+> [debug] [2026-08-08T16:41:56.798Z] Agent/TTY/nonInteractive: isAgent=true agentName=github_copilot_vscode_agent stdin.isTTY=true --non-interactive=false explicitFalse=false => nonInteractive=false
+> [debug] [2026-08-08T16:41:56.800Z] user supplied a possible target for deployment or an extension
+> [debug] [2026-08-08T16:41:56.913Z] failed to find extension command with name "vercel---prod"
+> [debug] [2026-08-08T16:41:57.178Z] Setting target to production
+> [debug] [2026-08-08T16:41:57.272Z] Spinner invoked (Retrieving project…) with a 1000ms delay
+> [debug] [2026-08-08T16:41:57.276Z] Valid access token, skipping token refresh.
+> [debug] [2026-08-08T16:41:57.322Z] #1 → GET https://api.vercel.com/teams/team_Xsz6H1VLuMMEAdU8LuzhMMai?teamId=team_Xsz6H1VLuMMEAdU8LuzhMMai
+> [debug] [2026-08-08T16:41:57.325Z] #2 → GET https://api.vercel.com/v9/projects/prj_ZfHAkO6A117JqMJ6fK0UtdW3eomM?teamId=team_Xsz6H1VLuMMEAdU8LuzhMMai
+> [debug] [2026-08-08T16:41:57.887Z] #1 ← 200 OK: sfo1::tg94t-1786207317392-1cbed1e965cd [565ms]
+> [debug] [2026-08-08T16:41:57.942Z] #2 ← 200 OK: sfo1::cfvr7-1786207317395-6020cffdb0f3 [617ms]
+The `name` property in vercel.json is deprecated (https://vercel.link/name-prop)
+> [debug] [2026-08-08T16:41:57.947Z] Error while parsing repo data: ENOENT: no such file or directory, open 'c:\Users\Usuario\Downloads\land page Manuela Agudelo\.git\config'
+> [debug] [2026-08-08T16:41:58.134Z] Failed to get last commit. The directory is likely not a Git repo, there are no latest commits, or it is corrupted.
+Error: this does not look like a git repo
+> [debug] [2026-08-08T16:41:58.139Z] Spinner invoked (Deploying cuadros-memorables/manuela-agudelo-landing) with a 0ms delay
+[client-debug] 2026-08-08T16:41:58.139Z Creating deployment...
+[client-debug] 2026-08-08T16:41:58.140Z Provided 'path' is a directory.
+[client-debug] 2026-08-08T16:41:58.144Z Found 26 rules in .vercelignore
+[client-debug] 2026-08-08T16:41:58.144Z Building file tree...
+[client-debug] 2026-08-08T16:41:58.153Z Found 33 files in the specified directory
+[client-debug] 2026-08-08T16:41:58.456Z Yielding a 'hashes-calculated' event with 33 hashes
+[client-debug] 2026-08-08T16:41:58.456Z Using provided API URL: https://api.vercel.com
+[client-debug] 2026-08-08T16:41:58.456Z Using provided user agent: vercel 58.4.4 node-v24.18.0 win32 (x64)
+[client-debug] 2026-08-08T16:41:58.456Z Setting platform version to harcoded value 2
+[client-debug] 2026-08-08T16:41:58.456Z Creating the deployment and starting upload...
+[client-debug] 2026-08-08T16:41:58.457Z Determining necessary files for upload...
+[client-debug] 2026-08-08T16:41:58.457Z Creating deployment
+[client-debug] 2026-08-08T16:41:58.459Z Sending deployment creation API request
+[client-debug] 2026-08-08T16:41:58.800Z Deployment response: {"error":{"code":"missing_files","message":"Missing files","missing":["4f5e5c8528268c550c643379429526565a20e2fb"]}}
+[client-debug] 2026-08-08T16:41:58.800Z Error: Deployment request status is 400
+[client-debug] 2026-08-08T16:41:58.800Z 1 files are required to upload
+[client-debug] 2026-08-08T16:41:58.801Z Yielding a 'file-count' event
+> [debug] [2026-08-08T16:41:58.801Z] Total files 33, 1 changed
+> [debug] [2026-08-08T16:41:58.802Z] Spinner invoked (Uploading [--------------------] (0.0B/2.2KB)) with a 0ms delay
+[client-debug] 2026-08-08T16:41:58.803Z Building an upload list...
+[client-debug] 2026-08-08T16:41:58.804Z Starting upload
+[client-debug] 2026-08-08T16:41:58.805Z POST https://api.vercel.com/v2/files?teamId=team_Xsz6H1VLuMMEAdU8LuzhMMai
+> [debug] [2026-08-08T16:41:58.808Z] Spinner invoked (Uploading [====================] (2.2KB/2.2KB)) with a 0ms delay
+[client-debug] 2026-08-08T16:41:59.129Z DONE in 324ms: POST https://api.vercel.com/v2/files?teamId=team_Xsz6H1VLuMMEAdU8LuzhMMai
+[client-debug] 2026-08-08T16:41:59.129Z File 4f5e5c8528268c550c643379429526565a20e2fb (c:\Users\Usuario\Downloads\land page Manuela Agudelo\debug_deploy.txt) uploaded
+[client-debug] 2026-08-08T16:41:59.130Z Yielding a 'file-uploaded' event
+> [debug] [2026-08-08T16:41:59.130Z] Uploaded: c:\Users\Usuario\Downloads\land page Manuela Agudelo\debug_deploy.txt (2.17KB)
+[client-debug] 2026-08-08T16:41:59.130Z All files uploaded
+[client-debug] 2026-08-08T16:41:59.130Z Yielding a 'all-files-uploaded' event
+[client-debug] 2026-08-08T16:41:59.130Z Starting deployment creation
+[client-debug] 2026-08-08T16:41:59.130Z Creating deployment
+[client-debug] 2026-08-08T16:41:59.131Z Sending deployment creation API request
+[client-debug] 2026-08-08T16:41:59.718Z Deployment response: {"alias":["manuela-agudelo-landing-cuadros-memorables.vercel.app"],"aliasAssigned":false,"automaticAliases":["manuela-agudelo-landing-cuadros-memorables.vercel.app"],"bootedAt":1786207319004,"buildingAt":1786207319004,"buildSkipped":false,"createdAt":1786207319004,"creator":{"uid":"k7QVp3EidLeWdUrjCDS8JJoe","username":"fabricioagudelo783-9158"},"id":"dpl_4V6eqaMkZDWG5iED7B2zhJCRCqym","name":"manuela-agudelo-landing","meta":{"actor":"github_copilot_vscode_agent"},"originCacheRegion":"iad1","project":{"id":"prj_ZfHAkO6A117JqMJ6fK0UtdW3eomM","name":"manuela-agudelo-landing","framework":null},"public":false,"readyState":"INITIALIZING","regions":["iad1"],"source":"cli","status":"INITIALIZING","target":"production","team":{"id":"team_Xsz6H1VLuMMEAdU8LuzhMMai","name":"Cuadros Memorables","slug":"cuadros-memorables"},"type":"LAMBDAS","url":"manuela-agudelo-landing-e22yrectz-cuadros-memorables.vercel.app","version":2,"previewCommentsEnabled":true,"oidcTokenClaims":{"sub":"owner:cuadros-memorables:project:manuela-agudelo-landing:environment:production","iss":"https://oidc.vercel.com/cuadros-memorables","scope":"owner:cuadros-memorables:project:manuela-agudelo-landing:environment:production","aud":"https://vercel.com/cuadros-memorables","owner":"cuadros-memorables","owner_id":"team_Xsz6H1VLuMMEAdU8LuzhMMai","project":"manuela-agudelo-landing","project_id":"prj_ZfHAkO6A117JqMJ6fK0UtdW3eomM","environment":"production","plan":"hobby"},"lambdas":[{"id":"bld_adg2w71ht","createdAt":1786207318941,"entrypoint":".","readyState":"READY","readyStateAt":1786207318941,"output":[]}],"aliasAssignedAt":null,"build":{"env":[]},"builds":[{"src":"index.html","use":"@vercel/static"}],"createdIn":"sfo1","env":[],"functions":null,"inspectorUrl":"https://vercel.com/cuadros-memorables/manuela-agudelo-landing/4V6eqaMkZDWG5iED7B2zhJCRCqym","isInConcurrentBuildsQueue":false,"isInSystemBuildsQueue":true,"ownerId":"team_Xsz6H1VLuMMEAdU8LuzhMMai","plan":"hobby","projectId":"prj_ZfHAkO6A117JqMJ6fK0UtdW3eomM","resourceConfig":{"buildMachine":{"defaultPurchaseType":"standard","purchaseType":"standard","machineSelectionType":"fixed"}},"projectSettings":{"buildCommand":null,"devCommand":null,"commandForIgnoringBuildStep":null,"installCommand":null,"outputDirectory":null,"speedInsights":{"id":"O60xFeQTJ1bKR2wOiztO5zBPXed","hasData":false},"webAnalytics":{"id":"nGyM5MruGBed4Wl543KutA12g"},"nodeVersion":"24.x"},"routes":null,"config":{"version":1,"secureComputePrimaryRegion":null,"secureComputeFallbackRegion":null,"functionTimeout":300,"functionType":"fluid","functionMemoryType":"standard","isUsingActiveCPU":true,"resourceConfig":{"buildMachine":{"defaultPurchaseType":"standard","purchaseType":"standard","machineSelectionType":"fixed"},"buildQueue":{"configuration":"SKIP_NAMESPACE_QUEUE"}}}}
+[client-debug] 2026-08-08T16:41:59.719Z Deployment created with a warning:  Due to `builds` existing in your configuration file, the Build and Development Settings defined in your Project Settings will not apply. Learn More: https://vercel.link/unused-build-settings
+[client-debug] 2026-08-08T16:41:59.719Z Yielding a 'warning' event
+[client-debug] 2026-08-08T16:41:59.719Z Deployment created
+[client-debug] 2026-08-08T16:41:59.719Z Yielding a 'created' event
+  Inspect         https://vercel.com/cuadros-memorables/manuela-agudelo-landing/4V6eqaMkZDWG5iED7B2zhJCRCqym
+  Production      https://manuela-agudelo-landing-e22yrectz-cuadros-memorables.vercel.app
+https://manuela-agudelo-landing-e22yrectz-cuadros-memorables.vercel.app> [debug] [2026-08-08T16:41:59.721Z] Spinner invoked (Building…) with a 0ms delay
+> [debug] [2026-08-08T16:41:59.721Z] #3 → GET https://api.vercel.com/v3/now/deployments/dpl_4V6eqaMkZDWG5iED7B2zhJCRCqym/events?direction=forward&follow=1&format=lines&teamId=team_Xsz6H1VLuMMEAdU8LuzhMMai
+[client-debug] 2026-08-08T16:41:59.722Z Waiting for deployment to be ready...
+[client-debug] 2026-08-08T16:41:59.722Z Waiting for builds and the deployment to complete...
+[client-debug] 2026-08-08T16:42:01.552Z Deployment state changed to BUILDING
+[client-debug] 2026-08-08T16:42:01.552Z Yielding a 'building' event
+> [debug] [2026-08-08T16:42:01.552Z] Spinner invoked (Building…) with a 0ms delay
+> [debug] [2026-08-08T16:42:02.081Z] #3 ← 200 OK: sfo1::lwhkx-1786207319451-37783432f88f [2.36s]
+> [debug] [2026-08-08T16:42:02.088Z] Spinner invoked (Running build in Washington, D.C., USA (East) – iad1) with a 0ms delay
+> [debug] [2026-08-08T16:42:02.088Z] Spinner invoked (Build machine configuration: 2 cores, 8 GB) with a 0ms delay
+> [debug] [2026-08-08T16:42:02.088Z] Spinner invoked (Retrieving list of deployment files...) with a 0ms delay
+> [debug] [2026-08-08T16:42:02.089Z] Spinner invoked (Previous build caches not available.) with a 0ms delay
+> [debug] [2026-08-08T16:42:03.113Z] Spinner invoked (Downloading 33 deployment files...) with a 0ms delay
+[client-debug] 2026-08-08T16:42:03.115Z Deployment state changed to READY
+[client-debug] 2026-08-08T16:42:03.115Z Yielding a 'ready' event
+[2K[1A[2K[G  Production      https://manuela-agudelo-landing-e22yrectz-cuadros-memorables.vercel.app
+> [debug] [2026-08-08T16:42:03.115Z] Spinner invoked (Completing…) with a 0ms delay
+[client-debug] 2026-08-08T16:42:03.115Z Deployment alias assigned from event stream
+[client-debug] 2026-08-08T16:42:03.115Z Deployment is ready
+[client-debug] 2026-08-08T16:42:03.115Z Yielding a 'alias-assigned' event
+▲ Aliased         https://manuela-agudelo-landing.vercel.app
+
+✓ Ready in 5s
+Due to `builds` existing in your configuration file, the Build and Development Settings defined in your Project Settings will not apply. Learn More: https://vercel.link/unused-build-settings
+
+Common next commands:
+- `vercel curl https://manuela-agudelo-landing-e22yrectz-cuadros-memorables.vercel.app`
+- `vercel inspect manuela-agudelo-landing-e22yrectz-cuadros-memorables.vercel.app --logs`
+- `vercel redeploy manuela-agudelo-landing-e22yrectz-cuadros-memorables.vercel.app`
+> [debug] [2026-08-08T16:42:05.038Z] Vercel CLI 58.4.4 (Node.js 24.18.0)
+
+> [debug] [2026-08-08T16:42:06.179Z] Telemetry subprocess killed due to timeout
+> [debug] [2026-08-08T16:42:06.209Z] Telemetry subprocess exited with code null

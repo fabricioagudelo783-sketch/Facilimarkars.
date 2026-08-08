@@ -1,0 +1,106 @@
+{
+  "brand": {
+    "name": "FACILI MARKARS",
+    "slogan": "Más opciones. Menos complicaciones.",
+    "positioning": "Especialistas en asesoría automotriz y financiación vehicular que ayudan a las personas a encontrar el vehículo ideal de forma fácil, rápida y confiable."
+  },
+  "hero": {
+    "title": "Tu próximo carro sin trámites, sin miedo y sin sorpresas.",
+    "subtitle": "Asesoría real, financiación flexible y acompañamiento humano para encontrar el vehículo ideal, incluso si eres reportado o no tienes historial crediticio.",
+    "cta": "Cotiza tu auto hoy",
+    "image": "FOTO%201.JPG"
+  },
+  "features": [
+    {
+      "title": "Asesoría personalizada",
+      "description": "Te guiamos en cada paso con claridad, transparencia y atención humana."
+    },
+    {
+      "title": "Financiación flexible",
+      "description": "Hasta 9 alternativas de crédito que se ajustan a tu perfil y tu presupuesto."
+    },
+    {
+      "title": "Garantía real",
+      "description": "Ofrecemos respaldo de hasta 1 año en garantía para mayor tranquilidad."
+    },
+    {
+      "title": "Multimarca",
+      "description": "Opciones Chevrolet y otras marcas sólidas para primer comprador, familias y emprendedores." 
+    }
+  ],
+  "process": [
+    {
+      "title": "Escuchamos tu necesidad",
+      "description": "Analizamos tu perfil para diseñar la opción de vehículo y crédito que más te conviene.",
+      "image": "FOTO2.JPG"
+    },
+    {
+      "title": "Presentamos soluciones reales",
+      "description": "Te entregamos alternativas con explicación honesta y acompañamiento paso a paso.",
+      "image": "FOTO%203.JPG"
+    }
+  ],
+  "catalog": [
+    {
+      "title": "Chevrolet Onix",
+      "image": "IMG_8183.JPG",
+      "description": "Modelo sólido y económico con cuota inicial accesible y respaldo de asesoría." 
+    },
+    {
+      "title": "Vehículo urbano multimarca",
+      "image": "IMG_8185.JPG",
+      "description": "Una unidad lista para movilidad urbana con opciones de financiación adaptable." 
+    },
+    {
+      "title": "SUV familiar",
+      "image": "IMG_8189.JPG",
+      "description": "Espacio y seguridad para tu familia con planes hechos para tu bolsillo." 
+    },
+    {
+      "title": "Sedán de confianza",
+      "image": "IMG_8190.JPG",
+      "description": "Transparencia en financiamiento y garantías para que compres sin preocupaciones." 
+    },
+    {
+      "title": "Compacto elegante",
+      "image": "IMG_8208.JPG",
+      "description": "Perfecto para quien busca estilo, comodidad y cuotas ajustadas." 
+    },
+    {
+      "title": "Hatchback flexible",
+      "image": "IMG_8375.JPG",
+      "description": "Excelente alternativa para primer comprador con acompañamiento experto." 
+    },
+    {
+      "title": "Auto familiar",
+      "image": "IMG_8387.JPG",
+      "description": "Opciones de financiamiento para familias que quieren movilidad segura y sin complicaciones." 
+    },
+    {
+      "title": "Coche premium usado",
+      "image": "IMG_8402.JPG",
+      "description": "Calidad superior y respaldo de garantía, con asesoría para elegir lo mejor." 
+    }
+  ],
+  "otherBrands": [
+    {
+      "name": "Toyota",
+      "description": "Movilidad confiable respaldada por marcas líderes en seguridad.",
+      "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "name": "Nissan",
+      "description": "Opciones versátiles con alternativas reales de financiación.",
+      "image": "https://images.unsplash.com/photo-1483721310020-03333e577078?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "name": "Kia",
+      "description": "Modelos modernos con planes de crédito que ayudan a cerrar decisión.",
+      "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=900&q=80"
+    }
+  ],
+  "contact": {
+    "phone": "+57 300 123 4567",
+    "email": "contacto@facilimarkars.com"
+  }
+}

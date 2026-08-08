@@ -1,0 +1,27 @@
+# FACILI MARKARS Landing Page
+
+## Objetivo
+Diseñar una landing page profesional para FACILI MARKARS, enfocada en el sector automotriz, con énfasis en asesoría y financiación flexible.
+
+## Estructura
+- Hero con imagen principal y hook contundente basado en el posicionamiento.
+- Sección de ventajas con diferenciadores clave.
+- Sección perfil de servicio con las fotos 2 y 3 distribuidas estratégicamente.
+- Catálogo de autos con imágenes existentes.
+- Marcas y opciones adicionales generadas para dar contexto premium.
+- Contacto directo con llamada a la acción para WhatsApp y correo.
+
+## Datos clave
+- Nombre: FACILI MARKARS
+- Eslogan: Más opciones. Menos complicaciones.
+- Paleta: #0F4CBA, #3B82F6, #3D3D3D, #E5E7EB, #FFFFFF.
+- Posicionamiento: asesoría automotriz + financiación vehicular simple, rápida y confiable.
+
+## Recursos
+- hero image: FOTO 1
+- secondary images: FOTO2, FOTO 3
+- catálogo: imágenes de autos del brief
+- marcas reales generadas: Toyota, Nissan, Kia
+
+## Deployment
+- `vercel --prod`

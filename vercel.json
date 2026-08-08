@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "facili-markars-landing",
+  "builds": [
+    {
+      "src": "index.html",
+      "use": "@vercel/static"
+    }
+  ]
+}
